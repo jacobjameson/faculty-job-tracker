@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-16T15:20:14.591Z",
+  "refreshed_at": "2026-12-17T15:20:49.474Z",
   "mode": "write",
   "policy": "append-only",
   "approved_sources": 6,
@@ -16,9 +16,9 @@
       "source": "Berkeley",
       "listing_url": "https://aprecruit.berkeley.edu/apply",
       "status": "ok",
-      "discovered": 140,
-      "eligible_titles": 6,
-      "evaluated": 6,
+      "discovered": 142,
+      "eligible_titles": 7,
+      "evaluated": 7,
       "matched": 0,
       "added": 0
     },
@@ -36,7 +36,7 @@
       "source": "UCLA",
       "listing_url": "https://recruit.apo.ucla.edu/apply",
       "status": "ok",
-      "discovered": 255,
+      "discovered": 259,
       "eligible_titles": 19,
       "evaluated": 19,
       "matched": 1,
@@ -46,9 +46,9 @@
       "source": "USC",
       "listing_url": "https://usccareers.usc.edu/category/faculty-jobs/1728-1209/40020/1",
       "status": "ok",
-      "discovered": 295,
-      "eligible_titles": 42,
-      "evaluated": 42,
+      "discovered": 292,
+      "eligible_titles": 43,
+      "evaluated": 43,
       "matched": 2,
       "added": 0
     },
@@ -68,8 +68,8 @@
       "listing_url": "https://careers.northwestern.edu/psc/hrnu_er/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
       "status": "ok",
       "discovered": 50,
-      "eligible_titles": 1,
-      "evaluated": 1,
+      "eligible_titles": 0,
+      "evaluated": 0,
       "matched": 0,
       "added": 0
     }
