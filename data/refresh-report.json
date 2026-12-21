@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-20T15:22:10.347Z",
+  "refreshed_at": "2026-12-21T15:20:49.294Z",
   "mode": "write",
   "policy": "append-only",
   "approved_sources": 6,
@@ -16,9 +16,9 @@
       "source": "Berkeley",
       "listing_url": "https://aprecruit.berkeley.edu/apply",
       "status": "ok",
-      "discovered": 145,
-      "eligible_titles": 8,
-      "evaluated": 8,
+      "discovered": 142,
+      "eligible_titles": 6,
+      "evaluated": 6,
       "matched": 0,
       "added": 0
     },
