@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-24T15:21:33.303Z",
+  "refreshed_at": "2026-12-25T15:21:00.448Z",
   "mode": "write",
   "policy": "append-only",
   "approved_sources": 6,
@@ -36,9 +36,9 @@
       "source": "UCLA",
       "listing_url": "https://recruit.apo.ucla.edu/apply",
       "status": "ok",
-      "discovered": 257,
-      "eligible_titles": 18,
-      "evaluated": 18,
+      "discovered": 255,
+      "eligible_titles": 17,
+      "evaluated": 17,
       "matched": 1,
       "added": 0
     },
@@ -67,7 +67,7 @@
       "source": "Northwestern",
       "listing_url": "https://careers.northwestern.edu/psc/hrnu_er/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U",
       "status": "ok",
-      "discovered": 0,
+      "discovered": 50,
       "eligible_titles": 0,
       "evaluated": 0,
       "matched": 0,
