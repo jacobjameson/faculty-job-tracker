@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-25T15:21:00.448Z",
+  "refreshed_at": "2026-12-26T15:20:30.544Z",
   "mode": "write",
   "policy": "append-only",
   "approved_sources": 6,
@@ -36,7 +36,7 @@
       "source": "UCLA",
       "listing_url": "https://recruit.apo.ucla.edu/apply",
       "status": "ok",
-      "discovered": 255,
+      "discovered": 256,
       "eligible_titles": 17,
       "evaluated": 17,
       "matched": 1,
